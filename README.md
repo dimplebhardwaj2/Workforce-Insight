@@ -4,7 +4,7 @@
   <img src="assets/banner.svg" alt="Workforce Insight — Predictive Analytics for Employee Attrition Using ML" width="780"/>
   <h4>Classical ML + Deep Learning (PyTorch) · MLflow tracking · Flask API · DVC · CI</h4>
 
-  <p><a href="https://github.com/Txxjasss/Workforce-Insight">github.com/Txxjasss/Workforce-Insight</a></p>
+  <p><a href="https://github.com/dimplebhardwaj2/Workforce-Insight">github.com/dimplebhardwaj2/Workforce-Insight</a></p>
 
   <p>
     <img src="https://img.shields.io/badge/Python-3.11%2B-blue" />
@@ -126,7 +126,7 @@ Workforce-Insight/
 ## 🚀 Quickstart
 
 ```bash
-git clone https://github.com/Txxjasss/Workforce-Insight.git
+git clone https://github.com/dimplebhardwaj2/Workforce-Insight.git
 cd Workforce-Insight
 
 pip install -r requirements.txt          # installs torch (CPU), mlflow, sklearn, flask...
